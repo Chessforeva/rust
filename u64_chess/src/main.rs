@@ -35,7 +35,8 @@
 //!
 //! Small fixes while porting:
 //!   * a quiet move onto the en-passant square is no longer flagged as capture;
-//!   * en-passant / castling "check+" flags use the correct updated occupancy.
+//!   * en-passant legality and en-passant / castling "check+" flags use the correct
+//!     updated occupancy (the captured pawn / moved king and rook).
 
 use std::sync::OnceLock;
 
